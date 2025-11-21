@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url("the-god-of-thunder-h4.jpg");
+    background-size: cover;
+  }
+  
+  .calendar {
+    max-width: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+    padding: 10px;
+    background-color: #fff5;
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    text-align: center;
+    padding: 10px;
+    
+  }
+  
+  .day {
+    background-color: #f0f0f0;
+    padding: 5px;
+  }
+  
+  .dates {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    text-align: center;
+  }
+  
+  .dates .date {
+    padding: 5px;
+    cursor: pointer;
+  }
+  
+  .dates .date:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .weekend {
+    background-color:burlywood;
+    border: 2px solid white;
+  }
+.today {
+    background-color:rgba(0, 128, 255, 0.621);
+    border: 2px solid  white ;
+    color: aliceblue;
+}
+    
